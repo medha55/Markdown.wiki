@@ -44,11 +44,11 @@ This beginner friendly article teaches you how to publish your free blog on word
 
 ## 4. Managing the Pages
 You need to create pages for your website, which are the various sections like **About me**, **Contact** and **Gallery**, etc. 
-* Click on the **Pages** option from the left menu. You will see two default pages named Home and Blog.
+* Click on the **Pages** option from the left menu. You will see two default pages named Home and Blog. Click on **Add new** to create a new page. 
 
 <img src="https://github.com/medha55/Markdown/blob/main/Step3-1.png" alt='Step 8' width="700"/>
 
-* Click on **Add new** to create a new page. You can choose the type of page from the left side menu, and the choice of theme from the ones before you. Or you can click on **Blank Page**, if you don't want to use the themes.
+* Now, you can choose the type of page from the left side menu, and the choice of theme from the boxes on the page. Or you can click on **Blank Page**, if you don't want to use the themes.
 
 <img src="https://github.com/medha55/Markdown/blob/main/Step3-2.png" alt='Step 9' width="700"/>
 
