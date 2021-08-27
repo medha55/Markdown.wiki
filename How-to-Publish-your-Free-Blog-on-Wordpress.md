@@ -33,7 +33,11 @@ This beginner friendly article teaches you how to publish your free blog on word
 
 * You will reach the "My Home" section of your website dashboard. Here, wordpress will promt you to give a name to your site. Click on **Name your site**.
 
+<img src="https://github.com/medha55/Markdown/blob/main/Step2-3.png" alt='Step 5' width="700"/>
+
 * It will take you to the "General Settings" sections. Give a site title of your choice and click on **All done, continue > Save Settings.** Then a pop-up will appear and on that, click on **Return to my home**
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step2-4.png" alt='Step 6' width="700"/>
 
 ## 3. Verifying the Email
 * Go to your Email inbox and click on **click here to confirm now**. This will redirect you to your dashboard again.
@@ -41,12 +45,23 @@ This beginner friendly article teaches you how to publish your free blog on word
 ## 4. Managing the Pages
 You need to create pages for your website, which are the various sections like **About me**, **Contact** and **Gallery**, etc. 
 * Click on the **Pages** option from the left menu. You will see two default pages named Home and Blog.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step3-1.png" alt='Step 8' width="700"/>
+
 * Click on **Add new** to create a new page. You can choose the type of page from the left side menu, and the choice of theme from the ones before you. Or you can click on **Blank Page**, if you don't want to use the themes.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step3-2.png" alt='Step 9' width="700"/>
+
 * When satisfied, click **Publish > Publish**.
 * You can then view your page, or add a new page again.
 * To go back to managing pages, click on the **Wordpress logo** on the top left of your screen, and then **View Pages**.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step3-3.png" alt='Step 10' width="700"/>
+
 * You can delete the unwanted pages by clicking on the three dots on the right side of the page name and then on **Trash**.
 **Note :** You cannot delete the default homepage without setting another page as the homepage. To do that, go to the three dots on the page you want to make homepage, and click on **Set as homepage**. 
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step3-4.png" alt='Step 11' width="700"/>
 
 ## 5. Setting up the Menu
 * Go to **My home**, from the left menu, and click on **Customize your site menu > Add a Menu**. 
