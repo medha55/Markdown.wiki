@@ -1,6 +1,5 @@
-# How to Publish your Free Blog on Wordpress
-
 This article teaches you how to publish your free blog on wordpress in 6 steps.
+## Table of Contents:
 
 
 ## 1. Logging into Wordpress
