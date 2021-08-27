@@ -15,13 +15,25 @@ This beginner friendly article teaches you how to publish your free blog on word
 
 ## 1. Logging into Wordpress
 * Go to [wordpress.com](wordpress.com) and click on **Start your Website**.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step1-1.png" alt='Step 1' width="700"/>
+
 * Now, log in with your Email id, choose a username and a password. This username is just for you, it has nothing to do with your website name.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step1-2.png" alt='Step 2' width="700"/>
 
 ## 2. Choosing a Domain and Site Name
 * Select a domain name from the options available. Scroll down to find the free options. You may have to tweak it around to find a free one which is available. Click on **Select**. 
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step2-1.png" alt='Step 3' width="700"/>
+
 * On the next page, ignore the paid options and click on **Start with a Free Site**.
-* You will reach the "My Home" section of your website dashboard. Here, wordpress will promt you to give a name to your site. Click on **Name your site**
-* It will take you to the "General Settings" sections. Give a site title of your choice and click on **All done, continue > Save Settings > Return to my home**
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step2-2.png" alt='Step 4' width="700"/>
+
+* You will reach the "My Home" section of your website dashboard. Here, wordpress will promt you to give a name to your site. Click on **Name your site**.
+
+* It will take you to the "General Settings" sections. Give a site title of your choice and click on **All done, continue > Save Settings.** Then a pop-up will appear and on that, click on **Return to my home**
 
 ## 3. Verifying the Email
 * Go to your Email inbox and click on **click here to confirm now**. This will redirect you to your dashboard again.
