@@ -39,6 +39,7 @@ This beginner friendly article teaches you how to publish your free blog on word
 
 * You will reach the "My Home" section of your website dashboard. Here, wordpress will promt you to give a name to your site. Click on **Name your site**.
 
+
 <img src="https://github.com/medha55/Markdown/blob/main/Step2-3.png" alt='Step 5' width="700"/>
 
 
