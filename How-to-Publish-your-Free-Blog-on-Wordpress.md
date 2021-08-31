@@ -110,7 +110,7 @@ You need to create pages for your website, which are the various sections like *
 
 * Then click on the **cross (X) button** on the left. This will redirect you to **My Home** again.
 
-## Launch the Website
+# Launch the Website
 * On **My Home**, click on the **Launch your site to the world**, on the menu to the right side of your screeen. 
 * Then, click on **Launch Site**. 
 * On the page that opens, choose a domain you want. For a free site, just select the **Skip Purchase** option.
