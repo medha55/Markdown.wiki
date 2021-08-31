@@ -1,17 +1,17 @@
 This beginner friendly article teaches you how to publish your free blog on wordpress in 6 steps.
  
 ## Table of Contents:
-[1. Logging into Wordpress](1.-Logging-into-Wordpress)
+[1. Logging into Wordpress](#1.-Logging-into-Wordpress)
 
-[2. Choosing a Domain and Site Name](2.-Choosing-a-Domain-and-Site-Name)
+[2. Choosing a Domain and Site Name](#2.-Choosing-a-Domain-and-Site-Name)
 
-[3. Verifying the Email](3.-Verifying-the-Email)
+[3. Verifying the Email](#3.-Verifying-the-Email)
 
-[4. Managing the Pages](4.-Managing-the-Pages)
+[4. Managing the Pages](#4.-Managing-the-Pages)
 
-[5. Setting up the Menu](5.-Setting-up-the-Menu)
+[5. Setting up the Menu](#5.-Setting-up-the-Menu)
 
-[6. Launch the Website](6.-Launch-the-Website)
+[6. Launch the Website](#6.-Launch-the-Website)
 
 
 ## 1. Logging into Wordpress
