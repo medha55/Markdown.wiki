@@ -53,18 +53,20 @@ This beginner friendly article teaches you how to publish your free blog on word
 ## 3. Verifying the Email
 * Go to your Email inbox and click on **click here to confirm now**. This will redirect you to your dashboard again.
 
+<img src="https://github.com/medha55/Markdown/blob/main/Step3.png" alt='Step 7' width="700"/>
+
 
 ## 4. Managing the Pages
 You need to create pages for your website, which are the various sections like **About me**, **Contact** and **Gallery**, etc. 
 * Click on the **Pages** option from the left menu. You will see two default pages named Home and Blog. Click on **Add new** to create a new page. 
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step3-1.png" alt='Step 8' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step4-1.png" alt='Step 8' width="700"/>
 
 
 
 * Now, you can choose the type of page from the left side menu, and the choice of theme from the boxes on the page. Or you can click on **Blank Page**, if you don't want to use the themes.
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step3-2.png" alt='Step 9' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step4-2.png" alt='Step 9' width="700"/>
 
 
 
@@ -72,25 +74,41 @@ You need to create pages for your website, which are the various sections like *
 * You can then view your page, or add a new page again.
 * To go back to managing pages, click on the **Wordpress logo** on the top left of your screen, and then **View Pages**.
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step3-3.png" alt='Step 10' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step4-3.png" alt='Step 10' width="700"/>
 
 
 
 * You can delete the unwanted pages by clicking on the three dots on the right side of the page name and then on **Trash**.
 **Note :** You cannot delete the default homepage without setting another page as the homepage. To do that, go to the three dots on the page you want to make homepage, and click on **Set as homepage**. 
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step3-4.png" alt='Step 11' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step4-4.png" alt='Step 11' width="700"/>
 
 
 
 ## 5. Setting up the Menu
 * Go to **My home**, from the left menu, and click on **Customize your site menu > Add a Menu**. 
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-1.png" alt='Step 12' width="700"/>
+
+
 * On the page that opens, click on **Create a New Menu**. Under the **Menu Name**, you can type a name for your manu. (Hint : Top Main Menu).
 * Select the chekcbox for **Primary**, since this is the main menu and then click on **Next**.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-2.png" alt='Step 13' width="700"/>
+
+
 * Then click on **Add Items** to add the items one by one. 
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-3.png" alt='Step 14' width="700"/>
+
+
 * You can reorder the items, by clicking on the **Reorder**, and using the arrow buttons beside the items.
-* Click **Done** when satisfied.
-* Click on **Save Changes** and then the cross button on the left. This will redirect you to **My Home** again.
+* Click **Done > Save Chnages** when satisfied.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-4.png" alt='Step 15' width="700"/>
+
+
+* Then click on the cross button on the left. This will redirect you to **My Home** again.
 
 ## 6. Launch the Website
 * Click on **Launch Site** and choose a domain you want. For a free site, just select the **Skip Purchase** option, and then **Start with a Free Site** again.
