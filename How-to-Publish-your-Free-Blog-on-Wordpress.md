@@ -11,7 +11,7 @@ This beginner friendly article teaches you how to publish your free blog on word
 
 [5. Setting up the Menu](#5.-Setting-up-the-Menu)
 
-[6. Launch the Website](#6-.-Launch-the-Website)
+[6. Launch the Website](#Launch-the-Website)
 
 
 ## 1. Logging into Wordpress
