@@ -1,20 +1,20 @@
 This beginner friendly article teaches you how to publish your free blog on wordpress in 6 steps.
  
 ## Table of Contents:
-[1. Logging into Wordpress](#1.-Logging-into-Wordpress)
+[Logging into Wordpress](#Logging-into-Wordpress)
 
-[2. Choosing a Domain and Site Name](#2.-Choosing-a-Domain-and-Site-Name)
+[Choosing a Domain and Site Name](#Choosing-a-Domain-and-Site-Name)
 
-[3. Verifying the Email](#3.-Verifying-the-Email)
+[Verifying the Email](#Verifying-the-Email)
 
-[4. Managing the Pages](#4.-Managing-the-Pages)
+[Managing the Pages](#Managing-the-Pages)
 
-[5. Setting up the Menu](#5.-Setting-up-the-Menu)
+[Setting up the Menu](#Setting-up-the-Menu)
 
-[Launch the Website](#Launch-the-Website)
+[Launching the Website](#Launching-the-Website)
 
 
-## 1. Logging into Wordpress
+# Logging into Wordpress
 
 * Go to [wordpress.com](wordpress.com) and click on **Start your Website**.
 
@@ -26,7 +26,7 @@ This beginner friendly article teaches you how to publish your free blog on word
 <img src="https://github.com/medha55/Markdown/blob/main/Step1-2.png" alt='Step 2' width="700"/>
 
 
-## 2. Choosing a Domain and Site Name
+# Choosing a Domain and Site Name
 * Select a domain name from the options available. Scroll down to find the free options. You may have to tweak it around to find a free one which is available. Click on **Select**. 
 
 <img src="https://github.com/medha55/Markdown/blob/main/Step2-1.png" alt='Step 3' width="700"/> 
@@ -50,7 +50,7 @@ This beginner friendly article teaches you how to publish your free blog on word
 
 
 
-## 3. Verifying the Email
+# Verifying the Email
 * Go to your Email inbox and click on **click here to confirm now**. This will redirect you to your dashboard again.
 
 <img src="https://github.com/medha55/Markdown/blob/main/Step3.png" alt='Step 7' width="500"/>
@@ -85,7 +85,7 @@ You need to create pages for your website, which are the various sections like *
 
 
 
-## 5. Setting up the Menu
+# Setting up the Menu
 * From the left menu, click on **My home**. Then click on **Customize your site menu**, from the menu om the right side of the screeen. Then, click on **Add a Menu**. 
 
 <img src="https://github.com/medha55/Markdown/blob/main/Step5-1.png" alt='Step 12' width="700"/>
@@ -110,7 +110,7 @@ You need to create pages for your website, which are the various sections like *
 
 * Then click on the **cross (X) button** on the left. This will redirect you to **My Home** again.
 
-# Launch the Website
+# Launching the Website
 * On **My Home**, click on the **Launch your site to the world**, on the menu to the right side of your screeen. 
 * Then, click on **Launch Site**. 
 * On the page that opens, choose a domain you want. For a free site, just select the **Skip Purchase** option.
