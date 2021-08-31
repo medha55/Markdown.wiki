@@ -29,12 +29,12 @@ This beginner friendly article teaches you how to publish your free blog on word
 ## 2. Choosing a Domain and Site Name
 * Select a domain name from the options available. Scroll down to find the free options. You may have to tweak it around to find a free one which is available. Click on **Select**. 
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step2-1.png" alt='Step 3' width="700"/> </br>
+<img src="https://github.com/medha55/Markdown/blob/main/Step2-1.png" alt='Step 3' width="700"/> 
 
 
 * On the next page, ignore the paid options and click on **Start with a Free Site**.
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step2-2.png" alt='Step 4' width="700"/> </br>
+<img src="https://github.com/medha55/Markdown/blob/main/Step2-2.png" alt='Step 4' width="700"/> 
 
 
 * You will reach the "My Home" section of your website dashboard. Here, wordpress will promt you to give a name to your site. Click on **Name your site**.
