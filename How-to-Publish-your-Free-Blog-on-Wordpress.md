@@ -86,29 +86,29 @@ You need to create pages for your website, which are the various sections like *
 
 
 ## 5. Setting up the Menu
-* Go to **My home**, from the left menu, and click on **Customize your site menu > Add a Menu**. 
+* From the left menu, click on **My home**. Then click on **Customize your site menu**, from the menu om the right side of the screeen. Then, click on **Add a Menu**. 
 
 <img src="https://github.com/medha55/Markdown/blob/main/Step5-1.png" alt='Step 12' width="700"/>
 
 
-* On the page that opens, click on **Create a New Menu**. Under the **Menu Name**, you can type a name for your manu. (Hint : Top Main Menu).
-* Select the chekcbox for **Primary**, since this is the main menu and then click on **Next**.
+* On the page that opens, click on **Create a New Menu**. 
+* Under the **Menu Name**, you can type a name for your manu. (Hint : Top Main Menu). Select the chekcbox for **Primary**, since this is the main menu. 
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step5-2.png" alt='Step 13' width="700"/>
-
-
-* Then click on **Add Items** to add the items one by one. 
-
-<img src="https://github.com/medha55/Markdown/blob/main/Step5-3.png" alt='Step 14' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-2.png" alt='Step 13' width="500"/>
 
 
-* You can reorder the items, by clicking on the **Reorder**, and using the arrow buttons beside the items.
-* Click **Done > Save Chnages** when satisfied.
+* Then click on **Next**.
+* Then click on **Add Items** and click on the **Plus (+) sign** beside the page names to add the items one by one. If you want to reorder the serial of items, click on **Reorder**.
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step5-4.png" alt='Step 15' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-3.png" alt='Step 14' width="500"/>
 
 
-* Then click on the cross button on the left. This will redirect you to **My Home** again.
+* To reorder, click on the arrows to toggle the list. When satisfied, click on **Done > Save Settings**.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step5-4.png" alt='Step 15' width="500"/>
+
+
+* Then click on the **cross (X) button** on the left. This will redirect you to **My Home** again.
 
 ## 6. Launch the Website
 * Click on **Launch Site** and choose a domain you want. For a free site, just select the **Skip Purchase** option, and then **Start with a Free Site** again.
