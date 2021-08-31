@@ -124,7 +124,8 @@ You need to create pages for your website, which are the various sections like *
 <img src="https://github.com/medha55/Markdown/blob/main/Step6-2.png" alt='Step 15' width="700"/>
 
 
-And, your site is live now. Learn how to change the images on your pages, add posts on your blog.
+And, your site is live now. 
+Learn how to change the images on your pages, add posts on your blog.
 
 
 
