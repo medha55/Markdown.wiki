@@ -111,7 +111,21 @@ You need to create pages for your website, which are the various sections like *
 * Then click on the **cross (X) button** on the left. This will redirect you to **My Home** again.
 
 ## 6. Launch the Website
-* Click on **Launch Site** and choose a domain you want. For a free site, just select the **Skip Purchase** option, and then **Start with a Free Site** again.
+* On **My Home**, click on the **Launch your site to the world**, on the menu to the right side of your screeen. 
+* Then, click on **Launch Site**. 
+* On the page that opens, choose a domain you want. For a free site, just select the **Skip Purchase** option.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step6-1.png" alt='Step 15' width="700"/>
+
+
+* Finally, click on **Start with a Free Site** again.
 * You will see a screen saying **You launched your site**.
+
+<img src="https://github.com/medha55/Markdown/blob/main/Step6-2.png" alt='Step 15' width="700"/>
+
+
+And, your site is live now. Learn how to change the images on your pages, add posts on your blog.
+
+
 
 
