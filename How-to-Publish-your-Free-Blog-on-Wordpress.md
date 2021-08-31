@@ -53,7 +53,7 @@ This beginner friendly article teaches you how to publish your free blog on word
 ## 3. Verifying the Email
 * Go to your Email inbox and click on **click here to confirm now**. This will redirect you to your dashboard again.
 
-<img src="https://github.com/medha55/Markdown/blob/main/Step3.png" alt='Step 7' width="700"/>
+<img src="https://github.com/medha55/Markdown/blob/main/Step3.png" alt='Step 7' width="500"/>
 
 
 ## 4. Managing the Pages
