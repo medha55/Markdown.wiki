@@ -1,4 +1,4 @@
-If you selected a **Blank page** instead of a theme, while **making your free wordpress website**, this is what to do next.
+If you selected a **Blank page** instead of a theme, while [making your free Wordpress site](https://github.com/medha55/Markdown/wiki/How-to-Publish-your-Free-Blog-on-Wordpress), this is what to do next.
 
 1. From **My home**, select **Pages**.
 1. Click on the three dots beside the name of the blank page you want to design. Choose **Edit** from the drop-down menu.
