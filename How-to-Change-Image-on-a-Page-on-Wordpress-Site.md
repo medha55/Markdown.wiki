@@ -1,4 +1,4 @@
-After learning to **make a free website on wordpress**, here is how you can change the images that came with the theme.
+After learning to [publish your free blog on Wordpress](https://github.com/medha55/Markdown/wiki/How-to-Publish-your-Free-Blog-on-Wordpress), here is how you can change the images that came with the theme.
 
 1. Go to **My Home** and click on **Pages**, from the left side menu.
 1. Click on the three dots beside the name of the page, whose image you want to change, and click on **Edit**.
