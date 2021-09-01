@@ -125,7 +125,8 @@ You need to create pages for your website, which are the various sections like *
 
 
 And, your site is live now. 
-Learn how to change the images on your pages, add posts on your blog.
+
+Learn how to [Change Images on your Wordpress Site](https://github.com/medha55/Markdown/wiki/How-to-Change-Image-on-a-Page-on-Wordpress-Site); 
 
 
 
