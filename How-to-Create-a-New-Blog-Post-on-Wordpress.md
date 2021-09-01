@@ -1,4 +1,4 @@
-After **making your free Wordpress website**, this is how you can add new posts. 
+After learning [how to publish your free Wordpress site](https://github.com/medha55/Markdown/wiki/How-to-Publish-your-Free-Blog-on-Wordpress), this is how you can add new posts. 
 
 1. On your dashboard, click on **Posts** from the menu on the left side.
 1. Then, click on **Add new post**.
